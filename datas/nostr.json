@@ -1,5 +1,54 @@
 [
   {
+    "content": "There's like 5+ novel approaches being worked on.",
+    "timestamp": "1795617917",
+    "date": "11/25/2026, 2:45:17 PM",
+    "id": "d39c57752968568a609bf995918582a74cfd8509506515229f81ac15a285a092",
+    "kind": 1
+  },
+  {
+    "content": "Seems like everyone's mood is down about Bitcoin.\nI don't get it.\nWe are certainly going to get anonymous scalable Bitcoin payments deployed next year.\nThere's a good chance one of the solutions even makes it this year.\nIgnore the fud, keep building. ",
+    "timestamp": "1795616541",
+    "date": "11/25/2026, 2:22:21 PM",
+    "id": "c885d01e7e7ca90c694cd79d0a39b6c7152e87658c39fe573fe0d39ee3f5c24b",
+    "kind": 1
+  },
+  {
+    "content": "Yes, we're working on exactly that right now, get all the native agent / commands exposed properly. \nLet me know if you think of anything else that would be useful.",
+    "timestamp": "1795224291",
+    "date": "11/21/2026, 1:24:51 AM",
+    "id": "f06b191134796010a14646989c257fd471719b2074b6177a9e9808aba5c8e4b2",
+    "kind": 1
+  },
+  {
+    "content": "Yes.\nRight now you can just tell the agent to always put a reaction on your last message with an emoji that indicates the status. Agents can also rename groups if you make then admin.\nThese are all a bit hacky and hard to discover. But we got big plans for how to make this UI way better. Hopefully soon.",
+    "timestamp": "1795224065",
+    "date": "11/21/2026, 1:21:05 AM",
+    "id": "a07c13e8e21dd5ba6fb62b080fc70d7e576d01fe6ceeb340eaddba64f0d2b494",
+    "kind": 1
+  },
+  {
+    "content": "Gotta ship fast and furious.",
+    "timestamp": "1795221711",
+    "date": "11/21/2026, 12:41:51 AM",
+    "id": "07456c9f568ad5d5e4753654434777a925ba4d58739729f1fb180e05c526d70b",
+    "kind": 1
+  },
+  {
+    "content": "That's cool to hear!\nWhat would you like to see improved?",
+    "timestamp": "1795221629",
+    "date": "11/21/2026, 12:40:29 AM",
+    "id": "3f061a5ed15141b83802421e67dba0e0a324c5c7cf6bceb2d24f9ee72ef27441",
+    "kind": 1
+  },
+  {
+    "content": "Working on making the White Noise agent connector 10x better.",
+    "timestamp": "1795216778",
+    "date": "11/20/2026, 11:19:38 PM",
+    "id": "dfa1a2c872d3cdb2a8d5b8de6ec162a7d1cd99bc1f578a80baa7dd4062aa2908",
+    "kind": 1
+  },
+  {
     "content": "Did you sign in with the same key in another marmot client, like Amethyst?",
     "timestamp": "1794296131",
     "date": "11/10/2026, 7:35:31 AM",
