@@ -1,5 +1,40 @@
 [
   {
+    "content": "40+ apps is just wild... \nJoin the burrow.",
+    "timestamp": "1796211491",
+    "date": "12/2/2026, 11:38:11 AM",
+    "id": "a116d627990e97564287b82e74b057c85df8704a81f07b55e85a65baf842feda",
+    "kind": 1
+  },
+  {
+    "content": "40+ apps, wallets, agents and libraries on Marmot now. 20 new just in november. Here's the recap: \n\nnostr:naddr1qvzqqqr4gupzph68k7k2pdkc07purnuc6d5lj6wn7560a465ghdr6mj57wm7gjajqy2hwumn8ghj7mn0wd68ytn00p68ytnyv4mz7qgwwaehxw309ahx7uewd3hkctcqr43826tvwskk7m3dd4shymt0wskkummkv4kkyetj95erqv3krw2u6x",
+    "timestamp": "1796210824",
+    "date": "12/2/2026, 11:27:04 AM",
+    "id": "8c7469286252301da80be59af919dc109aaf2abbcf660010c5cbae007594ed49",
+    "kind": 6
+  },
+  {
+    "content": "nostr:npub1whtn0s68y3cs98zysa4nxrfzss5g5snhndv35tk5m2sudsr7ltms48r3ec website and documentation is now available in 10 languages \nhttps://www.whitenoise.chat",
+    "timestamp": "1796175149",
+    "date": "12/2/2026, 1:32:29 AM",
+    "id": "b7746e3c85d0215d8ff03ff4da09161ccbdff7e04689d261b7f03644535961fe",
+    "kind": 1
+  },
+  {
+    "content": "We start the marmot community call in 3 minutes, join to see the demos\nnostr:nevent1qqsqpmt7rlcse04hdxzrkvk566u4vc9exw5fv263favpyx0qtx9pz7qprpmhxue69uhhyetvv9ujuerjv4sk66t5dqh8gme0qgsd73ah4jstdkrls0qulxxnd8ukn5l4xnldw4z9mg7ku48nkljyhvsrqsqqqqqp8ee5vy",
+    "timestamp": "1796140639",
+    "date": "12/1/2026, 3:57:19 PM",
+    "id": "187f9e4d59929f87ad0eb25621233cc021dfdc36bf14473f21ae8d7f3fac46f9",
+    "kind": 1
+  },
+  {
+    "content": "The next nostr:npub1whtn0s68y3cs98zysa4nxrfzss5g5snhndv35tk5m2sudsr7ltms48r3ec release will solve so many problems, especially around keeping busy groups in sync.\nIt pains me that it's taken so long to release, it was a huge chunk of work. We're also optimizing our dev & release workflow so that we can ship much faster, the goal is to not keep y'all waiting for the next improvements so long.\nStay tuned.",
+    "timestamp": "1796130072",
+    "date": "12/1/2026, 1:01:12 PM",
+    "id": "3afd694067d81e9b513aeb779e75802ce365763fe8a8471c53cc21a971c8a48c",
+    "kind": 1
+  },
+  {
     "content": "There's like 5+ novel approaches being worked on.",
     "timestamp": "1795617917",
     "date": "11/25/2026, 2:45:17 PM",
