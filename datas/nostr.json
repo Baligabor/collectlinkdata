@@ -1,5 +1,19 @@
 [
   {
+    "content": "So cool!",
+    "timestamp": "1796559603",
+    "date": "12/6/2026, 12:20:03 PM",
+    "id": "10621d23d1bd18d79163214dd8af2b70b44e56f313a511c86d158f8658b149ce",
+    "kind": 1
+  },
+  {
+    "content": "For the last few weeks waxwing and I have been building something we're really excited about: Licash.\n\nBitcoin ecash you can take back onchain.\n\nYou hold ecash at a hub, so payments are instant, private and almost free. Next to it you hold your own Bitcoin contract with that hub. If the hub disappears or cheats, you claim your notes on Bitcoin. You don't prove anything: the hub has to prove you already spent them, or pay.\n\nLike custodial ecash, but the mint can't rug you. Like an LSP, but your payments are private and you don't need to be online. No soft fork needed.\n\nHubs scale like web services, and swap providers link them to each other, to Lightning and onchain. Many hubs, one network.\n\nBuilt on Lichen (BABE). Live on Mutinynet now with an Android app, a CLI, hubs and providers. Mainnet soon. Come break it :-)\n\nhttps://github.com/lichenbtc-org/licash",
+    "timestamp": "1796559596",
+    "date": "12/6/2026, 12:19:56 PM",
+    "id": "f80987e8a9257ee33c3435af6a077a4c250e80ff395d5300b409b85f1912dd20",
+    "kind": 6
+  },
+  {
     "content": "40+ apps is just wild... \nJoin the burrow.",
     "timestamp": "1796211491",
     "date": "12/2/2026, 11:38:11 AM",
