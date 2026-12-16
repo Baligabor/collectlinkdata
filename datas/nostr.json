@@ -1,5 +1,117 @@
 [
   {
+    "content": "How about making the ecash transactions a standard mandatory 2 inputs 2 outputs, and the hub issues 0 value credentials to anyone.\nThis further improves homogeneity of the ecash transactions. Otherwise input output count could lead to clustering.",
+    "timestamp": "1797265920",
+    "date": "12/14/2026, 4:32:00 PM",
+    "id": "708772ca0cebed67bf1c178ea623ed9f28e52a5452233fa6ae0e8b0f1db839cd",
+    "kind": 1
+  },
+  {
+    "content": "Blind value ecash: digital cash where every note looks the same.\n\nhttps://stacker.news/items/1630545\n\nnostr:naddr1qvzqqqr4gupzqaze6ve67esxdurxe7rhjmnfpke6jml52d8eah6w4d6d7teqw2ymqqrnzd3nxq6ngdgx2q2jt",
+    "timestamp": "1797265863",
+    "date": "12/14/2026, 4:31:03 PM",
+    "id": "ed7d3fdbfd386a009c783c132717beb72a8540d83fde59067e92532dd7aeb114",
+    "kind": 6
+  },
+  {
+    "content": "Can I just say that the last part of my prediction here already turned out to be true...\nnostr:nevent1qqsv3pwsrel8e2gvd9xd08g28xmvw9fwsajccw072ul7p5u7u06uyjcpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzm7669svt0xkjsju50a22zurc0qa589z2xd4yatzx6p2z64a5e0cqcyqqqqqqgsxgnm7\nnostr:nprofile1qqs8gkwnxwhkvpn0qek0sauku6gdkw5klaznf70d7n4twn0j7grj3xcppemhxue69uhkummn9ekx7mp0qywhwumn8ghj7mn0wd68ytnzd96xxmmfdejhytnnda3kjctv9uq32amnwvaz7tmjv4kxz7fwv3sk6atn9e5k7tc6hyykq just fixed non custodial, infinitely scalable, anonymous Bitcoin transactions with Lichen.\nAnd we're not even at the end of the year.\n\nSo so bullish!\n\nnostr:nevent1qqs0mhjdgcs8ywzmzlqa6m72escglrr2htmpj9z7hqnxytufdc4z2mspr4mhxue69uhkummnw3ezucnfw33k76twv4ezuum0vd5kzmp0qgs8gkwnxwhkvpn0qek0sauku6gdkw5klaznf70d7n4twn0j7grj3xcrqsqqqqqprzu8w7",
+    "timestamp": "1797263644",
+    "date": "12/14/2026, 3:54:04 PM",
+    "id": "05b46123a55758648f793fa3d219c7976fb9c76b9e0f48fe0a2884a6440b37c0",
+    "kind": 1
+  },
+  {
+    "content": "Es scheint so, als ob du in der Gruppe stecken geblieben bist, als viele neue Leute hinzugefügt worden. Im nächsten release wird das repariert und du wirst wieder up to date sein.",
+    "timestamp": "1797018521",
+    "date": "12/11/2026, 7:48:41 PM",
+    "id": "595a7fab6caca885c61ce14df6973521418d58b1f372b9d29899c69b8dcf0e7a",
+    "kind": 1
+  },
+  {
+    "content": "Yes.\nhttps://github.com/marmot-protocol/whitenoise-linux",
+    "timestamp": "1797018474",
+    "date": "12/11/2026, 7:47:54 PM",
+    "id": "d327d1c44f964abf32b454345c8436824b5fab7be0330aa5312639da8c053226",
+    "kind": 1
+  },
+  {
+    "content": "Massive!",
+    "timestamp": "1797018438",
+    "date": "12/11/2026, 7:47:18 PM",
+    "id": "34de4e57b14fcda7b5f032a5922e18f7045a80d3e4010e7e120c413b3ca8e4a3",
+    "kind": 1
+  },
+  {
+    "content": " marmot-ts v0.10 is out 🦫\n\n  v0.10 is a big rework of marmot-ts, the TypeScript library for Marmot (MLS group messaging over Nostr). It has breaking\n  changes, but existing data comes with you.\n\n  What's new in the core library\n  - One typed database per account and group. Use the memory, IndexedDB or SQLite adapter, or plug in your own. Message\n    history lives in group.store, which you can query with ordinary Nostr filters.\n  - Live groups. client.groups.connect(id) keeps a group live: it backfills missed history, recovers when relays drop the\n    connection, and follows relay changes made by commits.\n  - Encrypted media. Send and download attachments with client.media. Uploads go to every Blossom server the group uses, and\n    files are cached (optionally encrypted at rest) and stay available as long as their message is kept.\n  - More post-quantum options. New X-Wing ciphersuites with ML-DSA signatures, and account identity proofs in every\n    post-quantum suite.\n  - Messages and invites.\n    - Disappearing messages are removed when their timer expires.\n    - Mentions are tagged so other clients see them.\n    - Members who were removed can accept a fresh invite and keep their earlier history.\n  - MLS upgraded to ts-mls 2.0.0.\n\n  Upgrading from v0.9: run migrateV09Database() once to copy groups, messages, key packages and invites into a v0.10 database\n  without re-joining. The changelog has a migration note for each breaking change.\n\n  Extra tools\n  - @internet-privacy/marmots-cli: the marmots CLI and its daemon, built for scripts and AI agents.\n  - @internet-privacy/marmots-tui: a terminal chat client.\n  - opencode-marmot: an OpenCode plugin that lets coding agents take part in Marmot groups, using the marmots CLI.\n\n  Standalone marmots and marmots-tui binaries for Linux, macOS and Windows are attached to the release.\n\n  📦 npm install @internet-privacy/marmot-ts@0.10\n  📖 Docs: https://marmot-protocol.github.io/marmot-ts/\n  📝 Release notes: https://github.com/marmot-protocol/marmot-ts/releases/tag/v0.10.0\n  🔁 Migrating from v0.9: https://marmot-protocol.github.io/marmot-ts/client/migrating-from-v0.9",
+    "timestamp": "1797018384",
+    "date": "12/11/2026, 7:46:24 PM",
+    "id": "83666f15c9011443e05645ef5d48fbd951537deb384a205c43c758af5a39fb04",
+    "kind": 6
+  },
+  {
+    "content": "\"We'll have anonymous, scaleable Bitcoin payments at the latest by next year.\" nostr:nprofile1qqst0mtgkp3du662ztj3l4fgts0purksu5fgek5n4vgmg9gt2hkn9lqppemhxue69uhkummn9ekx7mp0qythwumn8ghj7un9d3shjtnswf5k6ctv9ehx2ap0qythwumn8ghj7un9d3shjtnp0faxzmt09ehx2ap06fen87 \n\nhttps://fountain.fm/episode/oYmbyeyhaqYs36j5vtbd",
+    "timestamp": "1796954218",
+    "date": "12/11/2026, 1:56:58 AM",
+    "id": "6f6aafd9e5d7ca09af60fe09ad15d3dfbcf37b9da0980018a8650ac3a5c27278",
+    "kind": 6
+  },
+  {
+    "content": "Looking forward to that.",
+    "timestamp": "1796954170",
+    "date": "12/11/2026, 1:56:10 AM",
+    "id": "45665d1dbedf8f2e787e36d0f16fe7708696c7c34e105ed3361772861b568d39",
+    "kind": 1
+  },
+  {
+    "content": "💥 DROPPING SOON! 💥\n\"The internet is totally broken at the moment.\"\n\"No amount of end to end encryption is going to save you from Pegasus. That's just a fact.\"\n\nnostr:nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3jamnwvaz7tmswfjk66t4d5h8qunfd4skctnwv46z7qpqzuuajd7u3sx8xu92yav9jwxpr839cs0kc3q6t56vd5u9q033xmhs6un0n6, founder of nostr:nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3wamnwvaz7tmjv4kxz7fwwpexjmtpdshxuet59uqzqawhxlp5wfr3q2wyfpmtxvxj9ppg3fp80x6erghdfk4pcmq8a7hhwp9puf, joins me again to talk about building the most resilient messenger ever. He explains why he'd tell people to \"fork it and be free\" before ever adding Chat Control scanning, and how AI set the internet on fire.\n\n🔔 Stay tuned and subscribe to nostr:nprofile1qy28wumn8ghj7mtfwdekkete9ejx2umfvahqzrthwden5te0dehhxtnvdakqqgxup0q7qdfxz7mm6rm4dpr06y80lrtg22nut2n7zyacr8mp05lc3u69jf2l channels, links below!\n\nhttps://blossom.primal.net/d913d1be24cb4574b138a7392c556f6e1411b415966d652e28add4d63b83e964.jpg ",
+    "timestamp": "1796954159",
+    "date": "12/11/2026, 1:55:59 AM",
+    "id": "ed1c37c3c95fbedec1ec9801b1c596b802801679cc9266686f3a3ec21c2b342b",
+    "kind": 6
+  },
+  {
+    "content": "One caveat is with anonymous amount ecash the receiver must be online to consolidate, so it doesnt help in the bad case for huge offline receivers.",
+    "timestamp": "1796817746",
+    "date": "12/9/2026, 12:02:26 PM",
+    "id": "0a2c894629685d634cde574799537531ae994b6cc8076431e2be5bf6bd4e592f",
+    "kind": 1
+  },
+  {
+    "content": "Yes, that was my thinking as well.\nObvious privacy, scale and UX benefits in the ecash transaction side.\nBut then I'm not sure how it would work with the dispute onchain transactions, and since those must be clear text amounts, it might actually reveal the amount of a payment to the hub after all.",
+    "timestamp": "1796817698",
+    "date": "12/9/2026, 12:01:38 PM",
+    "id": "23104f73f8899194187b4be3287a7cdf10a8f0d458f2c4bccc2d778e8bf1580f",
+    "kind": 1
+  },
+  {
+    "content": "How would a Lichen system work with anonymous amount ecash tokens?\nnostr:npub1vadcfln4ugt2h9ruwsuwu5vu5am4xaka7pw6m7axy79aqyhp6u5q9knuu7 ",
+    "timestamp": "1796770241",
+    "date": "12/8/2026, 10:50:41 PM",
+    "id": "21dde7e8ab82a684fd66aea2d6c9c221ddb1ca10f3985f90f264df1b9a628a68",
+    "kind": 1
+  },
+  {
+    "content": "Love it.",
+    "timestamp": "1796765722",
+    "date": "12/8/2026, 9:35:22 PM",
+    "id": "1b598edcefa6022df386aafa7849937d75843c6bc913706799e864f6e2e5f372",
+    "kind": 1
+  },
+  {
+    "content": "Here's a graph explaining where we're heading with v2.1.\n\nThe most private app store in the world will now also be the most censorship-resistant (for real this time) while keeping the best UX.\n\nhttps://blossom.primal.net/2a750323635b07217d27b1b840d3b0c912acb5074fb95ccd4764e924ab028ea9.jpg",
+    "timestamp": "1796765625",
+    "date": "12/8/2026, 9:33:45 PM",
+    "id": "704e185ad634149db99464fc2e3bb29b3ef8ab2205e74b8510785f201937e53a",
+    "kind": 6
+  },
+  {
+    "content": "We've been testing multi device support in nostr:npub1whtn0s68y3cs98zysa4nxrfzss5g5snhndv35tk5m2sudsr7ltms48r3ec and it's working really well.\n\nTo roll this out everyone in a group needs to be uptodate, kinda like a hardfork.\n\nWe also started work on a hybrid post quantum marmot spec and implementation, which would be another hardfork.\n\nSo instead of rolling this out gradually, we'll do it all at once. This will help you avoid having to chase group members to update twice.",
+    "timestamp": "1796687204",
+    "date": "12/7/2026, 11:46:44 PM",
+    "id": "15632935714a2a01466427fc158831363de91a214ecd9e118cd11e1df912e9ba",
+    "kind": 1
+  },
+  {
     "content": "So cool!",
     "timestamp": "1796559603",
     "date": "12/6/2026, 12:20:03 PM",
