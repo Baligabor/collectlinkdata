@@ -1,5 +1,12 @@
 [
   {
+    "content": "A casual 10.5 hour conversation with Eric Voskuil about the new libbitcoin v4 release.\nI was always bullish on libbitcoin, now I am ecstatic. What they have achieved is utterly insane.\nA 15 MB binary, with 0 dependencies, that does initial block download and verification of the full Bitcoin chain in 15 minutes, runs on any device, and comes with full transaction index and a native wallet interface.\nIncredible.\nThis is what a Bitcoin full node should be.\n\nhttps://www.youtube.com/watch?v=8G-x8um4Am4\nnostr:npub12qz56plzehejkyp4waaannmnny4y4c30j8q55a3wlk49haslga2snypdx8 ",
+    "timestamp": "1797432482",
+    "date": "12/16/2026, 2:48:02 PM",
+    "id": "f8490d31c9f4357a17228ece71693ac7e79bb5f7bf17fd423395b931596fbece",
+    "kind": 1
+  },
+  {
     "content": "How about making the ecash transactions a standard mandatory 2 inputs 2 outputs, and the hub issues 0 value credentials to anyone.\nThis further improves homogeneity of the ecash transactions. Otherwise input output count could lead to clustering.",
     "timestamp": "1797265920",
     "date": "12/14/2026, 4:32:00 PM",
