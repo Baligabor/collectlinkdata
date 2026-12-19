@@ -1,5 +1,26 @@
 [
   {
+    "content": "Familiar voices: a directory of returning guests on my show. Paul Sztorc is at 13 episodes, Max Hillebrand (nostr:npub1klkk3vrzme455yh9rl2jshq7rc8dpegj3ndf82c3ks2sk40dxt7qulx3vt) 7, John Carvalho 6, Peter Todd (nostr:npub1ej493cmun8y9h3082spg5uvt63jgtewneve526g7e2urca2afrxqm3ndrm) 6, Ben Arc (nostr:npub1c878wu04lfqcl5avfy3p5x83ndpvedaxv0dg7pxthakq3jqdyzcs2n8avm) 5.\n\nEach portrait opens a page with every episode that guest was on. The portraits are stylized anime, in one shared VHS look.\n\nWho should be next on the list of people I bring back?\n\nhttps://bitcoin-takeover.com/guests/?utm_source=nostr&utm_medium=social&utm_campaign=every3h&utm_content=t-guests",
+    "timestamp": "1797614507",
+    "date": "12/18/2026, 5:21:47 PM",
+    "id": "8dcdf3de4a4af6effc8b47705f31a83b49739e430cbb633061bf63ef4c2291a9",
+    "kind": 6
+  },
+  {
+    "content": "Love it",
+    "timestamp": "1797614499",
+    "date": "12/18/2026, 5:21:39 PM",
+    "id": "4af51079bc2a1f5d7ab6162eacd76b59b6eabe3a20e70b9236c009aef9869e47",
+    "kind": 1
+  },
+  {
+    "content": "🎙 NEW EPISODE: AI & Surveillance: Here's the Exit\n\nnostr:nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3wamnwvaz7tmjv4kxz7fwdehhxtnnda3kjctv9uqzpw3my4mrrtn066mkreqfc5vhat9arkcfzgagxxcrvk9yflsn80mjs85hf3 says \"US intelligence agencies inherited Facebook and Google,\" that Europe is cracking down on self-custody because it needs financial surveillance, and that if Bitcoin ever failed, \"we just build the thing again.\" A cypherpunk, author and co-founder of Cryptohippie, returns to talk about:\n\n⚡ Coldcard hack\n⚡ NSA pressure on developers\n⚡ A coordinated attack on self-custody?\n⚡ Superintelligence as a fear hack\n⚡ Decentralized AI vs state control\n⚡ Bitcoin's identity crisis & Wall Street\n⚡ Advice for young builders\n\n🎧 Links below & in profile!\n\n🙏 Thanks to nostr:nprofile1qy28wumn8ghj7mtfwdekkete9ejx2umfvahqzrthwden5te0dehhxtnvdakqqgxup0q7qdfxz7mm6rm4dpr06y80lrtg22nut2n7zyacr8mp05lc3u69jf2l sponsors: nostr:nprofile1qyw8wumn8ghj7mn0wd68ytnpwpczuun4dehkuenvw4uzu6t0qy28wumn8ghj7un9d3shjtnyv9kh2uewd9hsqgrwgr0p28yxtq40dtm9c2h8wyg7zt4xsdl26cvtf7df3pqekpwt8unxuj9a, Trezor, Ledn and nostr:nprofile1qy8hwumn8ghj7mn0wd68ytnddakszyrhwden5te0dehhxarj9emkjmn9qqsvfl34cnxl92u3jsvktfk38j3quwyq3rq80pg6pw5tjudxdfwepxgsr8ea8!\n\nhttps://blossom.primal.net/f64c2638ea07c8e5788950b17cc83cf1a783393bd0a5b1bf11c6e0c8496d0a13.mp4 \n\n",
+    "timestamp": "1797614490",
+    "date": "12/18/2026, 5:21:30 PM",
+    "id": "7c38bb623586c20782887301fa151b1c1f228b8576b2135b8bd2292a71b177b9",
+    "kind": 6
+  },
+  {
     "content": "A casual 10.5 hour conversation with Eric Voskuil about the new libbitcoin v4 release.\nI was always bullish on libbitcoin, now I am ecstatic. What they have achieved is utterly insane.\nA 15 MB binary, with 0 dependencies, that does initial block download and verification of the full Bitcoin chain in 15 minutes, runs on any device, and comes with full transaction index and a native wallet interface.\nIncredible.\nThis is what a Bitcoin full node should be.\n\nhttps://www.youtube.com/watch?v=8G-x8um4Am4\nnostr:npub12qz56plzehejkyp4waaannmnny4y4c30j8q55a3wlk49haslga2snypdx8 ",
     "timestamp": "1797432482",
     "date": "12/16/2026, 2:48:02 PM",
