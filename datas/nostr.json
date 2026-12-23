@@ -1,5 +1,40 @@
 [
   {
+    "content": "Yes, we haven't done any work on Tor integration. \nHopefully we get to that soon.",
+    "timestamp": "1797865989",
+    "date": "12/21/2026, 3:13:09 PM",
+    "id": "cbe70afeafcd3d016b72eefc0064ad0812a43501c14da7142b77d8e7b41dc996",
+    "kind": 1
+  },
+  {
+    "content": "🎙 NEW: The Internet Is on Fire: Private Messaging & Chat Control\n \nnostr:nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3jamnwvaz7tmswfjk66t4d5h8qunfd4skctnwv46z7qpqzuuajd7u3sx8xu92yav9jwxpr839cs0kc3q6t56vd5u9q033xmhs6un0n6 says there's \"zero chance\" he'll ever put client-side scanning into nostr:nprofile1qy88wumn8ghj7mn0wvhxcmmv9uq3wamnwvaz7tmjv4kxz7fwwpexjmtpdshxuet59uqzqawhxlp5wfr3q2wyfpmtxvxj9ppg3fp80x6erghdfk4pcmq8a7hhwp9puf, that no encryption can save you from Pegasus, and that AI finding bugs in minutes has set the internet on fire. He's the creator of the nostr:nprofile1qyx8wumn8ghj7cnjvghxjmcpp4mhxue69uhkummn9ekx7mqqyr050dav5zmdslurc88e35mfl95a8af5lmt4g3w684h9fuahu39mym85zju protocol and founder of White Noise, a “decentralized Signal messenger”. We discuss:\n\n⚡ Signal's weak spot \n⚡ Nostr identities & Marmot protocol \n⚡ Messaging your own AI agents \n⚡ EU Chat Control \n⚡ Nonprofit over VC money \n⚡ Digital ID & a new internet \n⚡ The Coldcard hack \n⚡ AI audits of Bitcoin Core\n\n🎧 Links in bio & comment below!\n\nThanks to nostr:nprofile1qy28wumn8ghj7mtfwdekkete9ejx2umfvahqzrthwden5te0dehhxtnvdakqqgxup0q7qdfxz7mm6rm4dpr06y80lrtg22nut2n7zyacr8mp05lc3u69jf2l sponsors: nostr:nprofile1qyw8wumn8ghj7mn0wd68ytnpwpczuun4dehkuenvw4uzu6t0qy28wumn8ghj7un9d3shjtnyv9kh2uewd9hsqgrwgr0p28yxtq40dtm9c2h8wyg7zt4xsdl26cvtf7df3pqekpwt8unxuj9a, nostr:nprofile1qy8hwumn8ghj7mn0wd68ytnddakszyrhwden5te0dehhxarj9emkjmn9qqsvfl34cnxl92u3jsvktfk38j3quwyq3rq80pg6pw5tjudxdfwepxgsr8ea8, Ledn & Trezor. \n\nhttps://blossom.primal.net/ddea7e914d8969901e2941357368b8c69acb910289ddc7d3c4799f7c1d6e26a4.mp4 ",
+    "timestamp": "1797865932",
+    "date": "12/21/2026, 3:12:12 PM",
+    "id": "674930d8c5e8981f6b98a1d4f5d57ade8a58e4c66c69382fa8ebf1136206b6d0",
+    "kind": 6
+  },
+  {
+    "content": "Five new projects are live in [Awesome Marmot](https://marmot.build/awesome/).\n\n- **Civilist** — Encrypted group chat with shared authority. Members can require a quorum to sign group decisions and authorize subgroups. The essay extends the idea to software releases, public statements, and human approval of work prepared by AI agents. [Essay](https://civil.ist/essay/) · [Source](https://github.com/civil-ist/civilist-kmp)\n- **MiniPod** — A voice-first Nostr app for Android, iOS, and web. It uses Marmot for private group chats. [Try MiniPod](https://minipod.net) · [Source](https://github.com/MiniPodNet/MiniPod)\n- **Noroshi** — A Japanese and English Nostr client with Marmot group chat and encrypted photo and video sharing. Contact @npub1p0fxutfpzsvxs0wc7gl5nt4p29j8wmkjrzaag4zx2yx0daljntdsrjkxzq. [Install and contact](https://github.com/Itokichi0000/nostr-client/blob/main/INSTALL.md)\n- **CyberSlate** — Brings White Noise group chat to the Kobo Libra Colour e-reader through MDK. [Project demo](https://plebeiusgaragicus.github.io/cyberslate/) · [Source](https://github.com/PlebeiusGaragicus/cyberslate)\n- **Burrowguard** — Sends Bitcoin and Lightning node alerts to White Noise. Maintainer @npub1yn84ur49llj7pp9a7uv477f7vrpj0rj7df5pnfncvkusaxgy6jqsj9xgfl. [Source](https://github.com/kravens/burrowguard) · [Maintainer’s site](https://kravens.nl)\n\nI could verify public contact npubs for Noroshi and Burrowguard. The [discovery report](https://github.com/marmot-protocol/awesome-marmot/blob/master/docs/catalog-refresh-20261221.md) has the source evidence and the leads reviewed. All five listings were verified on the live [directory](https://marmot.build/awesome/) and [map](https://marmot.build/awesome/map/).",
+    "timestamp": "1797864456",
+    "date": "12/21/2026, 2:47:36 PM",
+    "id": "511e17d371f8b90fed483f9ecca8f3c393c8b740547ccc0cd243e19d4aafbf31",
+    "kind": 1
+  },
+  {
+    "content": "What do you mean?",
+    "timestamp": "1797864017",
+    "date": "12/21/2026, 2:40:17 PM",
+    "id": "b1b3c5e675526bffa67f324517fa9e9260c9c3e06fcf2a509c61290aa7cd03b6",
+    "kind": 1
+  },
+  {
+    "content": "nostr:npub1whtn0s68y3cs98zysa4nxrfzss5g5snhndv35tk5m2sudsr7ltms48r3ec is released!\nYou get desktop apps, hybrid ellyptic + lattice encryption, and more reliable groups.\nSorry that it took us a month, but this one turned out to be epic.\nhttps://whitenoise.chat",
+    "timestamp": "1797863455",
+    "date": "12/21/2026, 2:30:55 PM",
+    "id": "b70935ca51e015b654fe777a58cb6dabf24a0773f3314d16abcd221d7dedb2ee",
+    "kind": 1
+  },
+  {
     "content": "So yeah, another hit, Shielded CSV is out on mainnet.\nBitcoin privacy and scalability is fixed. \nAnd we can make it another 10x better.\n\nnostr:nprofile1qqs9qp2dql3vmuetzq6hw77eeaeej2j2ughers22wch0m2jm7c05w4gpz4mhxue69uhhyetvv9ujuerpd46hxtnfduhsz8nhwden5te0dehhxarj94c82c3wwajkcmr0wfjx2u3wdejhgtcpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtc3p3au7 Podcast: S17 E59: Launching Shielded CSV with Robin Linus, Liam Eagen & Ying Tong Lang\n https://bitcoin-takeover.com/audio/?name=2026-12-19_s17_e59_robin_linus_liam_eagen_ying_tong_lang_shielded_csv.mp3\n\nnostr:nevent1qqsqtdrpywj4wkry3aunlg7jr8rewmaeca4eur6glc9z3p9xgs9n0sqpzamhxue69uhhyetvv9ujuurjd9kkzmpwdejhgtczyzm7669svt0xkjsju50a22zurc0qa589z2xd4yatzx6p2z64a5e0cqcyqqqqqqgtwrzjt",
     "timestamp": "1797694979",
     "date": "12/19/2026, 3:42:59 PM",
